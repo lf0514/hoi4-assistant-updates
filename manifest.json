@@ -4,22 +4,22 @@
   "updated": "2026-12-18",
   "announce": "",
   "web": {
-    "version": "2026.12.18.9",
-    "notes": "v1.4.1：去掉各页面花哨的横幅配图，攻略回到干净好读的文字界面（国旗保留）；专注国家与国策库自动同步，浮窗国策锁定专注国家并对准起始国策。",
+    "version": "2026.12.18.10",
+    "notes": "v1.5.0：编制库拆成陆军/空军/海军三个标签；陆军新增「军队站位」图示与各条战线摆法；补充空军联队编成与部署要点、海军编队与屏卫比例。",
     "urls": [
-      "https://aka.doubaocdn.com/s/maMH6C9k7u"
+      "https://aka.doubaocdn.com/s/sVqJuER5yb"
     ],
-    "sha256": "41d8887c6d59de21f66bb62758caa9e587675ab72da1e5458159c4bacea8b328",
-    "size": 1205372
+    "sha256": "02599abaf0f4c0397e201fe7887c4c8d460ea95271538cb725981e5c4a3365ad",
+    "size": 1225721
   },
   "android": {
-    "versionCode": 10,
-    "versionName": "1.4.1",
-    "notes": "v1.4.1：去掉横幅配图，保留国旗；专注国家与国策库同步，浮窗国策锁定专注国家。",
+    "versionCode": 11,
+    "versionName": "1.5.0",
+    "notes": "v1.5.0：编制库分陆军/空军/海军，新增军队站位与陆海空部署要点。",
     "urls": [
-      "https://aka.doubaocdn.com/s/XL2yhVLtOs"
+      "https://aka.doubaocdn.com/s/rl9iXsxNik"
     ],
-    "sha256": "a24d5f659183ce5e0772e497f23254dd6b38badd899edecb2633078d90b9af4e",
-    "size": 423395
+    "sha256": "ff9d466042ce4b749099402cae1df604c0141870b14f102d0806572599d0a60a",
+    "size": 431679
   }
 }
