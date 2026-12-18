@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "app": "hoi4-assistant",
+  "updated": "2026-12-18",
+  "announce": "",
+  "web": {
+    "version": "2026.12.18.1",
+    "notes": "v1.1.0 内容包：加入 App 内更新（设置 → 检查更新）。",
+    "urls": ["https://aka.doubaocdn.com/s/vkLmfRkLmo"],
+    "sha256": "ba0d02da77cdd2b9814b5e93e2e8bdd187e2cbe478c45209d2f0810221576e95",
+    "size": 182073
+  },
+  "android": {
+    "versionCode": 2,
+    "versionName": "1.1.0",
+    "notes": "v1.1.0：设置里新增「检查更新」，支持内容包热更新和新版 APK 覆盖安装；修复攻略文字。",
+    "urls": ["https://aka.doubaocdn.com/s/42UDdHz2Ae"],
+    "sha256": "dbdf394b7c8b57b2295d6086221cb5347d387824e2aec86c470b7b341a1f4741",
+    "size": 95524
+  }
+}
