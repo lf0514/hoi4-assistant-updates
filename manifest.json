@@ -4,22 +4,22 @@
   "updated": "2026-12-18",
   "announce": "",
   "web": {
-    "version": "2026.12.18.11",
-    "notes": "v1.5.1：编制库陆军新增「师内排布」——按游戏内 5 列编制画出每个师各营怎么排（哪列放步兵、哪列放坦克火炮），附排布规则与 5 套示例图纸；师详情也能直接看排布图。",
+    "version": "2026.12.18.12",
+    "notes": "v1.6.0：把「装备库」改成「科研」，按 13 个国家分别给出科研顺序（德国中坦、苏联大纵深、美国航母、英国雷达、日本海军航空、中国步兵优先等），每个阶段写清为什么先点它；AI 问答也会自动带上你所在国家的科研路线。",
     "urls": [
-      "https://aka.doubaocdn.com/s/sk59oIyiSU"
+      "https://aka.doubaocdn.com/s/eCQc2zK3Nv"
     ],
-    "sha256": "52b091d9b4250ba453f81575ddc95b258f9a55d2758ad2a7ad6ff9b2b35e14ae",
-    "size": 1232364
+    "sha256": "61d6381a0425897add0e9030aee74e0439c4c1722986881e7c808d9bc4ee1c82",
+    "size": 1262065
   },
   "android": {
-    "versionCode": 12,
-    "versionName": "1.5.1",
-    "notes": "v1.5.1：编制库新增师内排布图纸（各营在 5 列里怎么排）+ 空军海军编成。",
+    "versionCode": 13,
+    "versionName": "1.6.0",
+    "notes": "v1.6.0：装备库改为科研页，13 国各自的科研顺序与理由。",
     "urls": [
-      "https://aka.doubaocdn.com/s/lCnwp7wOEj"
+      "https://aka.doubaocdn.com/s/IBNlia6IUo"
     ],
-    "sha256": "b166e69393738b6dc67a239ebc9e6f6fe53d0f1eb466db7c3bd5eab703ccfc0b",
-    "size": 435775
+    "sha256": "63b22532aa9854a97f3c878b6178512eb9d5f67a135688138cf57e8bb363c823",
+    "size": 444063
   }
 }
