@@ -1,25 +1,25 @@
 {
-  "schema": 1,
-  "app": "hoi4-assistant",
-  "updated": "2026-12-18",
-  "announce": "",
-  "web": {
-    "version": "2026.12.18.12",
-    "notes": "v1.6.0：把「装备库」改成「科研」，按 13 个国家分别给出科研顺序（德国中坦、苏联大纵深、美国航母、英国雷达、日本海军航空、中国步兵优先等），每个阶段写清为什么先点它；AI 问答也会自动带上你所在国家的科研路线。",
-    "urls": [
-      "https://aka.doubaocdn.com/s/eCQc2zK3Nv"
-    ],
-    "sha256": "61d6381a0425897add0e9030aee74e0439c4c1722986881e7c808d9bc4ee1c82",
-    "size": 1262065
-  },
-  "android": {
-    "versionCode": 13,
-    "versionName": "1.6.0",
-    "notes": "v1.6.0：装备库改为科研页，13 国各自的科研顺序与理由。",
-    "urls": [
-      "https://aka.doubaocdn.com/s/IBNlia6IUo"
-    ],
-    "sha256": "63b22532aa9854a97f3c878b6178512eb9d5f67a135688138cf57e8bb363c823",
-    "size": 444063
-  }
+ "schema": 1,
+ "app": "hoi4-assistant",
+ "updated": "2026-12-18",
+ "announce": "",
+ "web": {
+  "version": "2026.12.18.13",
+  "notes": "v1.7.0：编制库补上「师属支援连」（最多 5 格）与「团级支援连」（每列 3 营以上各挂 1 个）两套体系，含每个支援连的效果/消耗/什么时候带/什么时候别带；师内排布图直接标出该师带哪几个支援连；新增「手册」页（战斗宽度、各地形战场宽度、11 条机制速查）。",
+  "urls": [
+   "https://aka.doubaocdn.com/s/GjMrXJnlzw"
+  ],
+  "sha256": "651bf19af3affc35355b90b552875bcc78ddf4d66956b65612a5942355da21fb",
+  "size": 1284240
+ },
+ "android": {
+  "versionCode": 14,
+  "versionName": "1.7.0",
+  "notes": "v1.7.0：编制库区分师属支援连与团级支援连，新增手册页（宽度/地形/机制速查）。",
+  "urls": [
+   "https://aka.doubaocdn.com/s/Pbt5G9aNnm"
+  ],
+  "sha256": "090f100b3589f40d9439a387899eaa53b03aeb059d29ca52e0341142732b496c",
+  "size": 452350
+ }
 }
