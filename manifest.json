@@ -4,22 +4,22 @@
   "updated": "2026-12-18",
   "announce": "",
   "web": {
-    "version": "2026.12.18.3",
-    "notes": "1.20.2 完整国策树：用真实游戏文件解析出 55 个国家/地区、9807 个国策（中文名、前置、互斥、耗时、分类），点节点看详情并高亮整条前置链；同时修复旧缓存镜像导致版本回退的问题（只升不降）。",
+    "version": "2026.12.18.4",
+    "notes": "专注攻略模式：先选国家只看它的攻略；电脑端新增桌面小浮窗（置顶、可拖动、可最小化）；国策树支持鼠标滚轮和按住拖动。",
     "urls": [
-      "https://aka.doubaocdn.com/s/7boV3oIChn"
+      "https://aka.doubaocdn.com/s/4RxF2lI7ab"
     ],
-    "sha256": "9c06ccf6dc2254b3fbdf92243119d3826295e9cd181cfd5685f06563a4d17d04",
-    "size": 1116069
+    "sha256": "c2283fb1f3ccd498fb85ae4b66911505cfdee81266253440a2393e8aa6bb5522",
+    "size": 1126272
   },
   "android": {
-    "versionCode": 3,
-    "versionName": "1.1.1",
-    "notes": "v1.1.1：修复检查更新可能被旧缓存镜像降级的问题；更新清单改为多线路并行、取最高版本；内置 1.20.2 完整国策树。",
+    "versionCode": 4,
+    "versionName": "1.2.0",
+    "notes": "v1.2.0：新增专注攻略模式、桌面置顶小浮窗；国策树支持鼠标滚轮与拖动平移。",
     "urls": [
-      "https://aka.doubaocdn.com/s/3yRh6I1bez"
+      "https://aka.doubaocdn.com/s/yA6UqlcwCA"
     ],
-    "sha256": "63758df738ad1cd4b0eb98e204b982fcf321dfadf0a56cc43d218d78e448ebba",
-    "size": 386438
+    "sha256": "f6f2f7a6cd0119f46df57eba8b24d547a149a21ce22d57c1a3aa47bd2582dcdc",
+    "size": 390534
   }
 }
