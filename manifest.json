@@ -7,19 +7,19 @@
     "version": "2026.12.18.8",
     "notes": "v1.4.0：修复浮窗国策页没有锁定专注国家的问题——现在浮窗里看国策永远是你正在专注的国家，并且直接显示完整国策树、自动把视野对准起始国策；国策页顶部国家栏支持鼠标按住左右拖动、滚轮横向滚动，当前国家会自动滚到眼前；国家和浮窗标题都加上了国旗；全程序新增首页横幅、路线/科研/建设/学说/贸易/作战/装备/编制/AI 等配图，看图就能明白重点。",
     "urls": [
-      "https://aka.doubaocdn.com/s/HQGfUVR6xM"
+      "https://aka.doubaocdn.com/s/3EnwLpgTPy"
     ],
-    "sha256": "c4f539f6fe4a9e8ddd45849df6682f7423efd842223ee6bce7f3b05d9c81dfbb",
-    "size": 1536201
+    "sha256": "a867ca7a6019f709c896bd4ec4359b80274a274675e61c12db42dcf09736a597",
+    "size": 1536429
   },
   "android": {
     "versionCode": 9,
     "versionName": "1.4.0",
     "notes": "v1.4.0：浮窗国策锁定专注国家并自动对准起始国策；国家栏可拖动/滚轮横向滑动；新增国旗和攻略配图。",
     "urls": [
-      "https://aka.doubaocdn.com/s/UtI0znwbgS"
+      "https://aka.doubaocdn.com/s/gTXJrQiZkV"
     ],
-    "sha256": "68d1a4d4aa5f9e659187cbdfa3c7652f98aaf655286b43fb48e86166861adef2",
+    "sha256": "8f363da3242627fe6f7d644d90cf0a4a045020810b985725007ce90945d162f4",
     "size": 665150
   }
 }
