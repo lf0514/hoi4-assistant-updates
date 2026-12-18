@@ -4,22 +4,22 @@
   "updated": "2026-12-18",
   "announce": "",
   "web": {
-    "version": "2026.12.18.10",
-    "notes": "v1.5.0：编制库拆成陆军/空军/海军三个标签；陆军新增「军队站位」图示与各条战线摆法；补充空军联队编成与部署要点、海军编队与屏卫比例。",
+    "version": "2026.12.18.11",
+    "notes": "v1.5.1：编制库陆军新增「师内排布」——按游戏内 5 列编制画出每个师各营怎么排（哪列放步兵、哪列放坦克火炮），附排布规则与 5 套示例图纸；师详情也能直接看排布图。",
     "urls": [
-      "https://aka.doubaocdn.com/s/sVqJuER5yb"
+      "https://aka.doubaocdn.com/s/sk59oIyiSU"
     ],
-    "sha256": "02599abaf0f4c0397e201fe7887c4c8d460ea95271538cb725981e5c4a3365ad",
-    "size": 1225721
+    "sha256": "52b091d9b4250ba453f81575ddc95b258f9a55d2758ad2a7ad6ff9b2b35e14ae",
+    "size": 1232364
   },
   "android": {
-    "versionCode": 11,
-    "versionName": "1.5.0",
-    "notes": "v1.5.0：编制库分陆军/空军/海军，新增军队站位与陆海空部署要点。",
+    "versionCode": 12,
+    "versionName": "1.5.1",
+    "notes": "v1.5.1：编制库新增师内排布图纸（各营在 5 列里怎么排）+ 空军海军编成。",
     "urls": [
-      "https://aka.doubaocdn.com/s/rl9iXsxNik"
+      "https://aka.doubaocdn.com/s/lCnwp7wOEj"
     ],
-    "sha256": "ff9d466042ce4b749099402cae1df604c0141870b14f102d0806572599d0a60a",
-    "size": 431679
+    "sha256": "b166e69393738b6dc67a239ebc9e6f6fe53d0f1eb466db7c3bd5eab703ccfc0b",
+    "size": 435775
   }
 }
