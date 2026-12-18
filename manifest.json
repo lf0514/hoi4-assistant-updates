@@ -4,18 +4,22 @@
   "updated": "2026-12-18",
   "announce": "",
   "web": {
-    "version": "2026.12.18.2",
-    "notes": "侧边栏新增「支持 App 内更新」小字，用来验证内容包热更新。",
-    "urls": ["https://aka.doubaocdn.com/s/1Pwx7kvL4q"],
-    "sha256": "1e6032e514097aaf07bbc44422b9a4721be40e52819516b374a61e586c3fff4b",
-    "size": 1703
+    "version": "2026.12.18.3",
+    "notes": "1.20.2 完整国策树：用真实游戏文件解析出 55 个国家/地区、9807 个国策（中文名、前置、互斥、耗时、分类），点节点看详情并高亮整条前置链；同时修复旧缓存镜像导致版本回退的问题（只升不降）。",
+    "urls": [
+      "https://aka.doubaocdn.com/s/7boV3oIChn"
+    ],
+    "sha256": "9c06ccf6dc2254b3fbdf92243119d3826295e9cd181cfd5685f06563a4d17d04",
+    "size": 1116069
   },
   "android": {
-    "versionCode": 2,
-    "versionName": "1.1.0",
-    "notes": "v1.1.0：设置里新增「检查更新」，支持内容包热更新和新版 APK 覆盖安装；修复攻略文字。",
-    "urls": ["https://aka.doubaocdn.com/s/JubVME6EN4"],
-    "sha256": "30aed919a570f3a4935754024d2b097d1ac4702714f79934127565613a896b96",
-    "size": 95524
+    "versionCode": 3,
+    "versionName": "1.1.1",
+    "notes": "v1.1.1：修复检查更新可能被旧缓存镜像降级的问题；更新清单改为多线路并行、取最高版本；内置 1.20.2 完整国策树。",
+    "urls": [
+      "https://aka.doubaocdn.com/s/3yRh6I1bez"
+    ],
+    "sha256": "63758df738ad1cd4b0eb98e204b982fcf321dfadf0a56cc43d218d78e448ebba",
+    "size": 386438
   }
 }
