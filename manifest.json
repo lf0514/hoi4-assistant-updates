@@ -4,11 +4,11 @@
   "updated": "2026-12-18",
   "announce": "",
   "web": {
-    "version": "2026.12.18.1",
-    "notes": "v1.1.0 内容包：加入 App 内更新（设置 → 检查更新）。",
-    "urls": ["https://aka.doubaocdn.com/s/vkLmfRkLmo"],
-    "sha256": "ba0d02da77cdd2b9814b5e93e2e8bdd187e2cbe478c45209d2f0810221576e95",
-    "size": 182073
+    "version": "2026.12.18.2",
+    "notes": "侧边栏新增「支持 App 内更新」小字，用来验证内容包热更新。",
+    "urls": ["https://aka.doubaocdn.com/s/1Pwx7kvL4q"],
+    "sha256": "1e6032e514097aaf07bbc44422b9a4721be40e52819516b374a61e586c3fff4b",
+    "size": 1703
   },
   "android": {
     "versionCode": 2,
