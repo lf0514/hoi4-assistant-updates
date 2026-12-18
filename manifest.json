@@ -4,22 +4,22 @@
   "updated": "2026-12-18",
   "announce": "",
   "web": {
-    "version": "2026.12.18.6",
-    "notes": "v1.3.1：设置移到电脑端左侧导航栏（独立设置页），清空聊天记录不再关页面；小浮窗入口更明显——左栏「攻略浮窗」、首页「打开小浮窗」卡片、国家页和国策树页的「🪟 浮窗查看/看攻略」按钮，并附使用说明。",
+    "version": "2026.12.18.7",
+    "notes": "v1.3.2：小浮窗顶部新增「攻略 / 国策 / AI」三个切换按钮，浮窗里可以直接看完整国策树（可打勾记进度）和问 AI（自动带上当前国家已点/可点国策）；「— 最小化」改为收起成一条细标题栏，再点 ▢ 展开，玩游戏时不会被挡住。",
     "urls": [
-      "https://aka.doubaocdn.com/s/5lgS2nRjis"
+      "https://aka.doubaocdn.com/s/Rt08LQllpF"
     ],
-    "sha256": "780934ed88809d9eb977c465cfd87d11743537a4183abea63a8104188a5e5ea3",
-    "size": 1150450
+    "sha256": "db16cd60784721010aa1f05f19c8f8d2ec3765578a23f73e90399fb175d113d1",
+    "size": 1154285
   },
   "android": {
-    "versionCode": 7,
-    "versionName": "1.3.1",
-    "notes": "v1.3.1：设置移动到左侧导航栏；小浮窗入口更明显（左栏「攻略浮窗」、首页「打开小浮窗」卡片、国家页与国策树页按钮）。",
+    "versionCode": 8,
+    "versionName": "1.3.2",
+    "notes": "v1.3.2：小浮窗内可切换攻略/国策/AI；最小化改为收起成细标题栏，再点展开。",
     "urls": [
-      "https://aka.doubaocdn.com/s/UCLUC9fGDN"
+      "https://aka.doubaocdn.com/s/oHyqPuJyaS"
     ],
-    "sha256": "06109de8b8bb36543d260407f7e4a0a2f10fc8a0c3a722bf41fc6514e76fe8eb",
+    "sha256": "8f555e815da8ade237d18d22bebbdccd3d512b062b60271e91287249ab62bd77",
     "size": 398726
   }
 }
